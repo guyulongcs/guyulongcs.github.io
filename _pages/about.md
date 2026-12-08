@@ -9,7 +9,7 @@ redirect_from:
 ---
 
 ## Experience
-* 2025-       Research Scientist, Search Engine, Recommender System, and Online Advertisement.
+<!-- * 2025-       Research Scientist, Search Engine, Recommender System, and Online Advertisement. -->
 * 2024-2025 - Research Scientist, Tiktok's Online Advertisement, Tiktok.
 * 2022-2024 - Research Scientist, Douyin's Recommender System, Bytedance Ltd.
 * 2020-2022 - Research Scientist, Taobao's Search Engine, Alibaba Group
