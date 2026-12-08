@@ -9,16 +9,16 @@ redirect_from:
 ---
 
 ## Experience
-
+* 2025-       Research Scientist, Search Engine, Recommender System, and Online Advertisement.
 * 2024-2025 - Research Scientist, Tiktok's Online Advertisement, Tiktok.
-* 2022-2024 - Research Scientist, Douyin's E-commerce Recommender System, Bytedance Ltd.
-* 2020-2022 - Research Scientist, Taobao's E-commerce Search Engine, Alibaba Group
-* 2017-2020 - Research Scientist, JD's E-commerce Recommender System, JD.com
+* 2022-2024 - Research Scientist, Douyin's Recommender System, Bytedance Ltd.
+* 2020-2022 - Research Scientist, Taobao's Search Engine, Alibaba Group
+* 2017-2020 - Research Scientist, JD's Recommender System, JD.com
 * 2012-2017 - Ph.D., Department of Computer Science and Technology, Tsinghua University.
 
 ## Research interests
 
-Online advertising, Recommender system, Information retrieval, Deep learning, Large Language Model, Reinforcement learning.
+Online advertising, Recommender system, Information retrieval, Deep learning.
 
 
 ## Latest News
