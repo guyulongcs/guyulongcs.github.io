@@ -18,7 +18,7 @@ redirect_from:
 
 ## Research interests
 
-Online advertising, Recommender system, Information retrieval, Deep learning.
+Online advertising, Recommender system, Information retrieval.
 
 
 ## Latest News
